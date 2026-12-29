@@ -1,1 +1,0 @@
-Perfil publicable exportado desde Digital Connect. Sube estos archivos a tu repositorio o hosting estatico. Esta version esta minificada, incluye proteccion ligera anti-inspeccion no destructiva y no incluye el archivo maestro editable. Si antes subiste una version con service-worker.js o manifest.webmanifest, elimina esos archivos del repositorio para evitar cache viejo.
